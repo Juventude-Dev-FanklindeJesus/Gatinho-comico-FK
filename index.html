@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090d1f">
+  <meta name="description" content="Gatinho Cósmico — um mini game 2D feito com HTML, CSS e JavaScript.">
+  <title>Gatinho Cósmico | Franklin's Arcade</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#inicio" aria-label="Franklin's Arcade - início">
+      <span class="brand-mark">FJ</span>
+      <span>FRANKLIN<span class="brand-light">.ARCADE</span></span>
+    </a>
+    <nav aria-label="Navegação principal">
+      <a href="#jogo">Jogar</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#arquivos">Arquivos</a>
+    </nav>
+  </header>
+
+  <main id="inicio">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> MEU PROJETO 2D</p>
+        <h1>Uma aventura<br><span>fora deste mundo.</span></h1>
+        <p class="hero-description">Ajude um gatinho astronauta a atravessar o espaço, desviar dos meteoritos e colecionar estrelas.</p>
+        <a class="primary-link" href="#jogo"> <span>▶</span> Jogar agora</a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="planet planet-big"></div>
+        <div class="planet planet-small"></div>
+        <div class="hero-cat"><img src="arquivos/imagens/gatinho.png" alt="Gatinho astronauta" width="150" height="150"></div>
+        <span class="hero-star star-one">✦</span>
+        <span class="hero-star star-two">✧</span>
+        <span class="hero-star star-three">✦</span>
+      </div>
+    </section>
+
+    <section class="game-section" id="jogo">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">PRONTO PARA JOGAR?</p>
+          <h2>Gatinho Cósmico</h2>
+        </div>
+        <span class="game-tag">JOGO 2D • HTML / CSS / JS</span>
+      </div>
+
+      <div class="game-card">
+        <div class="game-bar">
+          <div class="game-title"><span class="live-dot"></span> MISSÃO ESPACIAL</div>
+          <div class="score-area">
+            <div class="score-item"><span>PONTOS</span><strong id="score">0000</strong></div>
+            <div class="score-item"><span>RECORDE</span><strong id="best">0000</strong></div>
+          </div>
+        </div>
+
+        <div class="canvas-wrap">
+          <canvas id="gameCanvas" width="960" height="420" aria-label="Jogo Gatinho Cósmico. Pule os meteoritos e colete estrelas."></canvas>
+          <div class="game-overlay" id="gameOverlay">
+            <div class="overlay-panel">
+              <span class="overlay-emoji" id="overlayEmoji">🐱</span>
+              <p class="overlay-kicker">MISSÃO: SOBREVIVER</p>
+              <h3 id="overlayTitle">Vamos explorar o espaço?</h3>
+              <p id="overlayMessage">Pule os meteoritos e pegue o máximo de estrelas que conseguir!</p>
+              <button class="play-button" id="startButton" type="button">Começar jogo <span>→</span></button>
+            </div>
+          </div>
+        </div>
+
+        <div class="game-controls">
+          <div class="control-hint"><kbd>ESPAÇO</kbd><kbd>↑</kbd><span>ou toque na tela para pular</span></div>
+          <button class="jump-button" id="jumpButton" type="button" aria-label="Pular">PULAR <span>↑</span></button>
+        </div>
+      </div>
+      <p class="mobile-note">No celular, use o botão <strong>PULAR</strong> ou toque na área do jogo.</p>
+    </section>
+
+    <section class="about-section" id="sobre">
+      <div class="about-intro">
+        <p class="eyebrow">POR TRÁS DO JOGO</p>
+        <h2>Pequeno no tamanho.<br><span>Grande na diversão.</span></h2>
+        <p>Este mini game foi criado como um projeto de portfólio para praticar desenvolvimento web e demonstrar como HTML, CSS e JavaScript podem trabalhar juntos em uma experiência interativa.</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card">
+          <span class="feature-icon">🎮</span>
+          <h3>Fácil de jogar</h3>
+          <p>Um único comando: pular e escapar dos obstáculos.</p>
+        </article>
+        <article class="feature-card">
+          <span class="feature-icon">📱</span>
+          <h3>Feito para todos</h3>
+          <p>Controles para computador, tablet e celular.</p>
+        </article>
+        <article class="feature-card">
+          <span class="feature-icon">⭐</span>
+          <h3>Seu recorde</h3>
+          <p>A melhor pontuação fica salva no próprio navegador.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="files-section" id="arquivos">
+      <div class="files-heading">
+        <div>
+          <p class="eyebrow">PASTA DO PROJETO</p>
+          <h2>Arquivos do jogo</h2>
+          <p class="files-description">As imagens usadas no jogo ficam guardadas nesta pasta. Assim, quando você enviar o projeto para o GitHub, elas vão junto e o jogo poderá carregá-las pelo próprio repositório.</p>
+        </div>
+        <span class="files-badge">2 IMAGENS LOCAIS</span>
+      </div>
+
+      <div class="file-tree" aria-label="Organização dos arquivos do projeto">
+        <div class="tree-root"><span>📁</span> gatinho-cosmico</div>
+        <div class="tree-folder"><span>📁</span> arquivos</div>
+        <div class="tree-folder tree-indent"><span>📁</span> imagens</div>
+        <div class="tree-file tree-indent-more"><span>🖼️</span> gatinho.png</div>
+        <div class="tree-file tree-indent-more"><span>🖼️</span> estrela.png</div>
+        <p class="tree-note">Também ficam na pasta principal: index.html, style.css, script.js e README.md.</p>
+      </div>
+
+      <div class="asset-grid">
+        <article class="asset-card">
+          <div class="asset-preview"><img src="arquivos/imagens/gatinho.png" alt="Arquivo de imagem do gatinho astronauta"></div>
+          <div class="asset-info">
+            <div><h3>gatinho.png</h3><p>Personagem principal do jogo.</p></div>
+            <a href="arquivos/imagens/gatinho.png" target="_blank" rel="noopener">Abrir imagem ↗</a>
+          </div>
+        </article>
+        <article class="asset-card">
+          <div class="asset-preview"><img src="arquivos/imagens/estrela.png" alt="Arquivo de imagem da estrela dourada"></div>
+          <div class="asset-info">
+            <div><h3>estrela.png</h3><p>Item que o jogador coleta para ganhar pontos.</p></div>
+            <a href="arquivos/imagens/estrela.png" target="_blank" rel="noopener">Abrir imagem ↗</a>
+          </div>
+        </article>
+      </div>
+      <p class="files-tip"><strong>Importante:</strong> envie a pasta <code>arquivos</code> inteira para o GitHub, sem mudar os nomes ou o lugar das imagens.</p>
+    </section>
+  </main>
+
+  <footer>
+    <span>FRANKLIN<span class="brand-light">.ARCADE</span></span>
+    <span>Feito com HTML, CSS e JavaScript 💜</span>
+    <span class="credit">Imagens organizadas na pasta arquivos/imagens.</span>
+  </footer>
+</body>
+</html>
